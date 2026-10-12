@@ -963,6 +963,18 @@ async function main() {
   const select = document.getElementById("focus-select");
   let camera = null;
 
+  function readSideFromUrl() {
+    const side = new URLSearchParams(location.search).get("side");
+    return side === "oghina" || side === "zachia" ? side : "all";
+  }
+
+  function writeSideToUrl(side) {
+    const url = new URL(location.href);
+    if (!side || side === "all") url.searchParams.delete("side");
+    else url.searchParams.set("side", side);
+    history.replaceState(null, "", url);
+  }
+
   function fillFocusOptions() {
     const prev = select.value;
     select.replaceChildren();
@@ -984,6 +996,8 @@ async function main() {
   }
 
   function rebuild(side) {
+    sideSelect.value = side;
+    writeSideToUrl(side);
     PEOPLE = peopleForSide(ALL_PEOPLE, side);
     const units = buildUnits(PEOPLE);
     const bounds = layout(PEOPLE, units);
@@ -1077,7 +1091,7 @@ async function main() {
   const hint = document.getElementById("hint");
   setTimeout(() => hint.classList.add("fade"), 4000);
 
-  rebuild("all");
+  rebuild(readSideFromUrl());
 }
 
 main().catch((err) => {
