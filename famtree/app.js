@@ -131,7 +131,7 @@ function parseSpreadsheet(text) {
     const cols = parseRow(lines[i], delimiter);
     while (cols.length < headers.length) cols.push("");
     const row = Object.fromEntries(headers.map((h, j) => [h, (cols[j] ?? "").trim()]));
-    if (!row.id) continue;
+    if (!row.id || row.id.startsWith("-")) continue;
     people.set(row.id, {
       ...row,
       photo_url: row.photo_url ?? "",
