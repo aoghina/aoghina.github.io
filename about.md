@@ -18,6 +18,7 @@ title: About
 * I founded [TasteDive](https://tastedive.com) around 2010 (aquired by [Qloo](https://en.wikipedia.org/wiki/Qloo) in 2018) ([my profile](https://tastedive.com/andrei))
 * Various (AI-powered) personal projects, like [CouchVibe](https://couchvibe.com) and [WitSparks](https://witsparks.com)
 * Writings including [Why Socialism Fails](/why-socialism-fails/) - based on first-hand experience
+* [*What they never tell you*](https://witsparks.com/book), a free ebook on ten slogans of our time
 * I've also worked at [Hyves](https://en.wikipedia.org/wiki/Hyves), [TravelBird](https://de.wikipedia.org/wiki/TravelBird), [Telegraaf Media Group](https://en.wikipedia.org/wiki/Telegraaf_Media_Groep) (The Netherlands), [Qloo](https://en.wikipedia.org/wiki/Qloo) (US), [SoftHost](http://www.softhost.eu/) (Romania)
 
 ### This site
