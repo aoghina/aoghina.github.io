@@ -3,24 +3,44 @@
 // Super small header above the content for site name and short description.
 
 .masthead {
-  padding-top:    1rem;
-  padding-bottom: 1rem;
-  margin-bottom: 3rem;
+  padding-top:    1.35rem;
+  padding-bottom: 1.1rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--line);
 }
 
 .masthead-title {
   margin-top: 0;
   margin-bottom: 0;
-  color: #505050;
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
 
   a {
-    color: #505050;
+    color: var(--ink);
+
+    &:hover,
+    &:focus {
+      color: var(--accent);
+      text-decoration: none;
+    }
   }
 
   small {
-    font-size: 75%;
-    font-weight: 400;
-    color: #c0c0c0;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--muted);
     letter-spacing: 0;
+
+    a {
+      color: var(--muted);
+
+      &:hover,
+      &:focus {
+        color: var(--accent);
+      }
+    }
   }
 }

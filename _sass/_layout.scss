@@ -3,13 +3,23 @@
 // Styles for managing the structural hierarchy of the site.
 
 .container {
-  max-width: 38rem;
-  padding-left:  1.5rem;
-  padding-right: 1.5rem;
+  max-width: 40rem;
+  padding-left:  1.35rem;
+  padding-right: 1.35rem;
   margin-left:  auto;
   margin-right: auto;
 }
 
-footer {
-  margin-bottom: 2rem;
+.content {
+  padding-top: 0.5rem;
+}
+
+footer.footer {
+  margin-top: 3rem;
+  margin-bottom: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.85rem;
 }

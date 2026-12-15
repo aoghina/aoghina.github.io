@@ -12,32 +12,46 @@
 .page-title,
 .post-title,
 .post-title a {
-  color: #303030;
+  color: var(--ink);
 }
 .page-title,
 .post-title {
   margin-top: 0;
+  font-size: 1.75rem;
+  letter-spacing: -0.025em;
+}
+
+.post-title a {
+  &:hover,
+  &:focus {
+    color: var(--accent);
+    text-decoration: none;
+  }
 }
 
 .post-subtitle {
-  margin: -0.25rem 0 0.75rem;
-  font-size: 1.15rem;
+  margin: -0.15rem 0 0.85rem;
+  font-size: 1.1rem;
   font-weight: 400;
   font-style: italic;
-  line-height: 1.35;
-  color: #6a6a6a;
+  line-height: 1.4;
+  color: var(--muted);
 }
 
 // Meta data line below post title
 .post-date {
   display: block;
-  margin-top: -.25rem;
-  margin-bottom: 1rem;
-  color: #9a9a9a;
+  margin-top: -.15rem;
+  margin-bottom: 1.15rem;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--muted);
 }
 
 .share-plug {
-    border-top: 1px solid #eee;
+    border-top: 1px solid var(--line);
     padding-top: 2rem;
     margin-bottom: 2em;
 }
@@ -47,7 +61,7 @@
 .related {
   padding-top: 2rem;
   padding-bottom: 2rem;
-  border-top: 1px solid #eee;
+  border-top: 1px solid var(--line);
 }
 
 .related-posts {
@@ -61,11 +75,11 @@
   li {
     small {
       font-size: 75%;
-      color: #999;
+      color: var(--muted);
     }
 
     a:hover {
-      color: #268bd2;
+      color: var(--accent);
       text-decoration: none;
 
       small {
@@ -81,5 +95,8 @@
 }
 
 .post-more {
-  margin-top: 0.75rem;
+  margin-top: 0.85rem;
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  font-weight: 600;
 }
